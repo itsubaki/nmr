@@ -276,7 +276,7 @@ $('play').addEventListener('click', () => {
   if (number('progress') >= modes[mode].max) $('progress').value = 0;
   stage = modes[mode].stages.length - 1;
   playing = true;
-  $('play').textContent = 'Ⅱ Pause evolution';
+  $('play').textContent = '⏸ Pause evolution';
   $('play').setAttribute('aria-pressed', 'true');
   animation = requestAnimationFrame(animate);
 });
